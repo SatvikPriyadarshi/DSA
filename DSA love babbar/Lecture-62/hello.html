@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+
+    <title>sPlayer</title>
+  </head>
+  <body>
+    <div class="container-fluid p-5 bg-dark text-white">
+      <h1 class="text-center">sPlayer</h1>
+    </div>
+    <div class="container mt-5">
+      <div class="row">
+        <div class="col-md-6">
+          <h2 class="text-center mb-4">Music</h2>
+          <div id="music-player">
+            <audio id="audio" controls></audio>
+          </div>
+          <div class="form-group mt-4">
+            <label for="music-select">Select a song:</label>
+            <select class="form-control" id="music-select">
+              <option value="hee.mp3">hee</option>
+              <option value="song2.mp3">Song 2</option>
+              <option value="song3.mp3">Song 3</option>
+            </select>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <h2 class="text-center mb-4">Video</h2>
+          <div id="video-player">
+            <video id="video" controls></video>
+          </div>
+          <div class="form-group mt-4">
+            <label for="video-select">Select a video:</label>
+            <select class="form-control" id="video-select">
+              <option value="video1.mp4">Video 1</option>
+              <option value="video2.mp4">Video 2</option>
+              <option value="video3.mp4">Video 3</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4
